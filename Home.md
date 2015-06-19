@@ -11,8 +11,9 @@ This project consist of a step7 Siemens program, and WinCC Flexible 2008 hmi pro
  	when completed all cases. Need to add timer after last case
 				  or else cases get stuck
 *  Add logic for jam
-*  Add fb's for conveyor 2 and 3 and test them.
 *  Create hmi for one conveyor.
+*  Add FB's for conveyor 2 and 3 and test them.
+*  Create hmi for allconveyors.
 
 Add all files needed to run project.
 
