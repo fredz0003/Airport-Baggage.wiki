@@ -2,6 +2,7 @@ Welcome to the Airport-Baggage wiki!
 
 ### Description of project
 This project consist of a step7 Siemens program, and WinCC Flexible 2008 hmi project integrated. It will be simulated using Nirtec machines simulator. It will also be designed in phases.
+The scenario is as follows, there are 3 conveyors, 1 joint table, and a sorter conveyor with a mechanical arm. There are also stack lights to show status, and proximity sensors to detect cases. The system will have auto/manual modes. Safety will also be taken into consideration, jams, estops, etc.
 
 ### Design phases
 * Create conveyor FB and run it in manual. Done
