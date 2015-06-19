@@ -21,4 +21,4 @@ Add design document guidelines.
 
 I/O List.
 
-Video link to show first phase.
+Video link to show conveyor 1 running in manual.
